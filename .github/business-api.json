@@ -1,0 +1,12 @@
+{
+  "master": "business-api",
+  "commit": "0346d3a0402d259b22bdb34f3ef7562c6356082a",
+  "copies": {
+    "vendor/gap/contract.abap": "src/zif_bus_gap_reader.intf.abap",
+    "vendor/gap/memory.abap": "src/zcl_bus_gap_memory.clas.abap"
+  },
+  "rename": {
+    "zabaputil_if_gap_reader": "zif_bus_gap_reader",
+    "zabaputil_cl_gap_memory": "zcl_bus_gap_memory"
+  }
+}
